@@ -8,7 +8,7 @@
     <script>
       (() => {
         const saved = localStorage.getItem('spd-theme')
-        const theme = saved === 'light' || saved === 'dark' ? saved : (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light')
+        const theme = saved === 'light' || saved === 'dark' ? saved : 'light'
         document.documentElement.dataset.theme = theme
         document.documentElement.style.colorScheme = theme
       })()
