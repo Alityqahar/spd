@@ -1,6 +1,6 @@
 # SPD — Satuan Penegak Disiplin
 
-SPD adalah prototype website informasi dan pendaftaran anggota organisasi Satuan Penegak Disiplin. Website ini dibuat untuk pembelajaran dan eksperimen, bukan sebagai sistem resmi SPD.
+Web ini adalh prototype website informasi dan pendaftaran anggota organisasi Satuan Penegak Disiplin. Website ini dibuat untuk pembelajaran dan eksperimen, bukan sebagai sistem resmi SPD.
 
 ## Fitur Utama
 
